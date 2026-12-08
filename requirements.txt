@@ -1,1 +1,6 @@
-﻿"fastapi[standard]`nuvicorn[standard]`npython-multipart`nsqlalchemy`npydantic`npytest`nhttpx" | Set-Content -Path requirements.txt -Encoding UTF8
+﻿fastapi
+uvicorn
+python-multipart
+pydantic
+pytest
+httpx
