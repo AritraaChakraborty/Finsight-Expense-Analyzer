@@ -184,7 +184,7 @@ sequenceDiagram
 * **Live FastAPI Backend:** [https://finsight-expense-analyzer.vercel.app/](https://finsight-expense-analyzer.vercel.app/)
 * **Interactive Swagger Docs:** [https://finsight-expense-analyzer.vercel.app/docs](https://finsight-expense-analyzer.vercel.app/docs)
 * **Backend Repository:** [github.com/AritraaChakraborty/Finsight-Expense-Analyzer](https://github.com/AritraaChakraborty/Finsight-Expense-Analyzer)
-* **Frontend Repository:** [https://github.com/AritraaChakraborty/Finsight-Expense-Analyzer-Frontend]
+* **Frontend Repository:** [github.com/AritraaChakraborty/Finsight-Expense-Analyzer-Frontend](https://github.com/AritraaChakraborty/Finsight-Expense-Analyzer-Frontend)
 
 ### Run Locally
 
